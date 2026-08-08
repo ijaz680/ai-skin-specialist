@@ -1,0 +1,17 @@
+[project]
+name = "ai-skin-specialist"
+version = "0.1.0"
+description = "AI-powered skin consultation assistant with voice transcription, image/video analysis, and doctor-style audio responses built with Gradio, Groq, and Deepgram."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "deepgram-sdk>=7.4.0",
+    "gradio>=6.19.0",
+    "groq>=1.5.0",
+    "gtts>=2.5.4",
+    "opencv-python-headless",
+    "pillow>=12.3.0",
+    "pytest",
+    "python-dotenv>=1.2.2",
+    "speechrecognition>=3.17.0",
+]
